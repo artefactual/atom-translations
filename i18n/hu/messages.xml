@@ -3347,14 +3347,14 @@ pl.: bibliográfiai idézés.</target>
         <target xml:space="preserve" state="final">Adja meg a jogi védettség kezdeti dátumát, ha ismert. A dátum szabályos formája: ÉÉÉÉ-HH-NN</target>
         <note>https://github.com/artefactual/atom/blob/master/apps/qubit/modules/right/templates/editSuccess.php</note>
       </trans-unit>
-      <trans-unit id="c7856c267f042afefdcdeaff2246bad18c9a6b70" approved="yes" xml:space="preserve">
+      <trans-unit id="c7856c267f042afefdcdeaff2246bad18c9a6b70" approved="no" xml:space="preserve">
         <source xml:space="preserve">Enter the digital latitude of the institution's physical location (rather than degrees, minutes and seconds), e.g. 49.459044</source>
-        <target xml:space="preserve" state="final">Adja meg az intézmény fizikai elhelyezkedésének digitális hosszúságát (fokok, percek és másodpercek helyett) pl.:49.459044</target>
+        <target xml:space="preserve" state="translated">Adja meg az intézmény helyének földrajzi hosszúságát digitális formában (fokok, percek és másodpercek helyett) pl.:49.459044</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/sfIsdiahPlugin/modules/sfIsdiahPlugin/actions/editAction.class.php</note>
       </trans-unit>
-      <trans-unit id="d3b0fb2cd18b22fb1592d3e3919c069fc23e6579" approved="yes" xml:space="preserve">
+      <trans-unit id="d3b0fb2cd18b22fb1592d3e3919c069fc23e6579" approved="no" xml:space="preserve">
         <source xml:space="preserve">Enter the digital longitude of the institution's physical location (rather than degrees, minutes and seconds), e.g. -104.296984</source>
-        <target xml:space="preserve" state="final">Adja meg az intézmény fizikai elhelyezkedésének digitális szélességét (fokok, percek és másodpercek helyett) pl.: -104.296984</target>
+        <target xml:space="preserve" state="translated">Adja meg az intézmény helyének földrajzi szélességét digitális formában (fokok, percek és másodpercek helyett) pl.: -104.296984</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/sfIsdiahPlugin/modules/sfIsdiahPlugin/actions/editAction.class.php</note>
       </trans-unit>
       <trans-unit id="cdddf0d0bd5b6859a807aa96dd11f7acbbb95164" approved="yes" xml:space="preserve">
@@ -4495,6 +4495,7 @@ Publikációt meghatározó kifejezéseket illetően:
       </trans-unit>
       <trans-unit id="7b07bf71445b05c31ec39570ec64dd1165468c23">
         <source xml:space="preserve">Ingested</source>
+        <target state="translated">Behelyezett</target>
         <note>https://github.com/artefactual/atom/blob/master/apps/qubit/modules/digitalobject/templates/_metadata.php</note>
       </trans-unit>
       <trans-unit id="18f99833bb423f35b13b6374e87a08306b82f669" approved="yes" xml:space="preserve">
@@ -6218,6 +6219,7 @@ Publikációt meghatározó kifejezéseket illetően:
       </trans-unit>
       <trans-unit id="ae0613ebf9ba58f3c31ed9f54b7b796b4bff00bd">
         <source xml:space="preserve">Preservation system access statement</source>
+        <target state="translated">Őrzési rendszer hozzáférési nyilatkozata</target>
         <note>https://github.com/artefactual/atom/blob/master/apps/qubit/modules/settings/templates/permissionsSuccess.php</note>
       </trans-unit>
       <trans-unit id="f1fbb2b43dca281d0138f4fcc92543ad143ef0b1" approved="yes" xml:space="preserve">
@@ -6282,10 +6284,12 @@ Publikációt meghatározó kifejezéseket illetően:
       </trans-unit>
       <trans-unit id="9db108ba6b7f6571356060929e37dae65878cfca">
         <source xml:space="preserve">Privacy Policy</source>
+        <target state="translated">Személyiségi jogi eljárásrend</target>
         <note>https://github.com/artefactual/atom/blob/master/data/fixtures/menus.yml</note>
       </trans-unit>
       <trans-unit id="6097c6cc468677650d41c74ed4c6e477f517934d">
         <source xml:space="preserve">Privacy notification settings saved.</source>
+        <target state="translated">A személyiségi jogi beállítások mentése megtörtént.</target>
         <note>https://github.com/artefactual/atom/blob/master/apps/qubit/modules/settings/actions/privacyNotificationAction.class.php</note>
       </trans-unit>
       <trans-unit id="237dfa0a21c8e17a7276cf161eef7e0fba067c47" approved="yes" xml:space="preserve">
@@ -7240,6 +7244,7 @@ Publikációt meghatározó kifejezéseket illetően:
       </trans-unit>
       <trans-unit id="e658b2249d48c4f427a38fd312d7f97bcdccc88d">
         <source xml:space="preserve">SWORD plugin setting changed: the AtoM worker must be restarted for this change to take effect.</source>
+        <target state="translated">A SWORD kiegészítő beállításai megváltoztak: az AtoM-ot újra kell indítani, hogy a változások érvényre jussanak.</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/sfPluginAdminPlugin/modules/sfPluginAdminPlugin/actions/pluginsAction.class.php</note>
       </trans-unit>
       <trans-unit id="6df74794c02a082a6a784cde86a2b95263645e31" approved="yes" xml:space="preserve">
@@ -9791,18 +9796,22 @@ Publikációt meghatározó kifejezéseket illetően:
       </trans-unit>
       <trans-unit id="b535755bbd76362811e002ff059e18109a4677ba">
         <source xml:space="preserve">CSV Validator default behaviour when CSV Import is run</source>
+        <target state="translated">A CSV ellenőrzés alapértelmezett viselkedése, amikor a CSV importálás fut</target>
         <note>https://github.com/artefactual/atom/blob/master/apps/qubit/modules/settings/templates/csvValidatorSuccess.php</note>
       </trans-unit>
       <trans-unit id="59111261792a4ce6ed4e944962c291866db87173">
         <source xml:space="preserve">CSV Validator settings</source>
+        <target state="translated">CSV ellenőrzési beállítások</target>
         <note>https://github.com/artefactual/atom/blob/master/apps/qubit/modules/settings/templates/csvValidatorSuccess.php</note>
       </trans-unit>
       <trans-unit id="556bca43ae5a851e83a44f440a05f215d6b36da0">
         <source xml:space="preserve">CSV Validator settings saved.</source>
+        <target state="translated">A CSV ellenőrzési beállításai mentésre kerültek.</target>
         <note>https://github.com/artefactual/atom/blob/master/apps/qubit/modules/settings/actions/csvValidatorAction.class.php</note>
       </trans-unit>
       <trans-unit id="9da35c8944601ee03b90d2b2490ada4f0456e773">
         <source xml:space="preserve">CSV validation initiated. Check %1%job %2%%3% to view the results of the validation.</source>
+        <target state="translated">A CSV ellenőrzés megkezdődött. A %1%job %2%%3% alatt megtekinthető az ellenőrzés eredménye.</target>
         <note>https://github.com/artefactual/atom/blob/master/apps/qubit/modules/object/actions/validateCsvAction.class.php</note>
       </trans-unit>
       <trans-unit id="5098426d37f45f66ca605c85963ed19fb908be8b" xml:space="preserve">
@@ -10034,6 +10043,7 @@ Publikációt meghatározó kifejezéseket illetően:
       </trans-unit>
       <trans-unit id="74cefc028e3b388b140fdd1b050431758efdb244">
         <source xml:space="preserve">OAI repository settings saved.</source>
+        <target state="translated">Az OAI repozitórium beállításai mentésre kerültek.</target>
         <note>https://github.com/artefactual/atom/blob/master/apps/qubit/modules/settings/actions/oaiAction.class.php</note>
       </trans-unit>
       <trans-unit id="3cbb766cbc254b94014a83d35ef683f383c52f1f" xml:space="preserve">
@@ -10043,6 +10053,7 @@ Publikációt meghatározó kifejezéseket illetően:
       </trans-unit>
       <trans-unit id="7283b3fa4e512b081b4bf170285cc57ddd3f14a2">
         <source xml:space="preserve">Off - validation is not run before CSV imports</source>
+        <target state="translated">Kikapcsolva - az ellenőrzés nem futtatható CSV importálások előtt</target>
         <note>https://github.com/artefactual/atom/blob/master/apps/qubit/modules/settings/actions/csvValidatorAction.class.php</note>
       </trans-unit>
       <trans-unit id="4c67e263d49691257e1a5e788ba585d3e5cd2582" xml:space="preserve">
@@ -10077,10 +10088,12 @@ Publikációt meghatározó kifejezéseket illetően:
       </trans-unit>
       <trans-unit id="09e5e53c4e6a96968c6a71f6f5e59d65acab2ed6">
         <source xml:space="preserve">Permission toggles</source>
+        <target state="translated">Engedély kapcsolók</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/arDominionB5Plugin/modules/settings/templates/permissionsSuccess.php</note>
       </trans-unit>
       <trans-unit id="21fc6c4a36c30692885de673ca68043b93edba7e">
         <source xml:space="preserve">Permissive - validation is run; warnings are ignored</source>
+        <target state="translated">Engedélyezett - az ellenőrzés fut; a figyelmeztetések figyelmen kívül hagyva</target>
         <note>https://github.com/artefactual/atom/blob/master/apps/qubit/modules/settings/actions/csvValidatorAction.class.php</note>
       </trans-unit>
       <trans-unit id="24d7d551ab0043fe76c57662f8fbcf321f5b8175" xml:space="preserve">
@@ -10255,6 +10268,7 @@ Publikációt meghatározó kifejezéseket illetően:
       </trans-unit>
       <trans-unit id="906116b1dd3e40cf3c978815d31c78ba03e1f034">
         <source xml:space="preserve">The Title and Level of description values entered on this page will be applied to each child description created for the associated digital objects - '%dd%' represents an incrementing 2-value number, so by default descriptions created via this uploader will be named image 01, image 02, etc.</source>
+        <target state="translated">Az ezen az oldalon megadott cím és szint értékek érvényesek lesznek minden alárendelt szintű leírásra, amelyeket a csatlakozó digitális objektumok számára hoztak létre. - '%dd%' egy növekvő kétjegyű számot jelöl, tehát az ezen felöltő segítségével létrehozott leírások alapértelmezett módon az image 01, image 02 nevet kapják.</target>
         <note>https://github.com/artefactual/atom/blob/master/apps/qubit/modules/informationobject/templates/multiFileUploadSuccess.php</note>
       </trans-unit>
       <trans-unit id="51a22867f6efaef995457a64cb9c6d3fb40aef90" xml:space="preserve">
@@ -10274,6 +10288,7 @@ Publikációt meghatározó kifejezéseket illetően:
       </trans-unit>
       <trans-unit id="3fee5ac5370d662597deb5e406fc97df9745e11c">
         <source xml:space="preserve">The upload limit of %1% GB for &lt;a class="alert-link" href="%2%"&gt;%3%&lt;/a&gt; has been reached</source>
+        <target state="translated">Elérte a &lt;a class="alert-link" href="%2%"&gt;%3%&lt;/a&gt; számára megadott %1% GB feltöltési határértéket</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/arDominionB5Plugin/modules/object/templates/addDigitalObjectSuccess.php</note>
       </trans-unit>
       <trans-unit id="ab90d9d736f9e0909b62d0922e0482e4b827449f" xml:space="preserve">
@@ -10348,6 +10363,7 @@ Publikációt meghatározó kifejezéseket illetően:
       </trans-unit>
       <trans-unit id="27d309dc1e6b949b0575766ac1577cbe8888efa4">
         <source xml:space="preserve">Uploads for &lt;a class="alert-link" href="%1%"&gt;%2%&lt;/a&gt; are disabled</source>
+        <target state="translated">Nem lehetséges feltöltés a &lt;a class="alert-link" href="%2%"&gt;%3%&lt;/a&gt; számára</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/arDominionB5Plugin/modules/object/templates/addDigitalObjectSuccess.php</note>
       </trans-unit>
       <trans-unit id="92e03ff1b889abb086d29b7aa5e82549cdd0696b" xml:space="preserve">
@@ -10377,14 +10393,17 @@ Publikációt meghatározó kifejezéseket illetően:
       </trans-unit>
       <trans-unit id="5eee28c34c29accde79c9e6e57bb96d19aa66c17">
         <source xml:space="preserve">When enabled the text above will appear in the %1% metadata section to describe how a user may access the original and preservation copy of the file stored in a linked digital preservation system. The text appears in the "Permissions" field. When disabled, the "Permissions" field is not displayed.</source>
+        <target state="translated">Amikor engedélyezve van, a %1% metadata szekcióban olvasható szöveg felvilágosítást ad arról, hogy a felhaszáló hogyan érheti el a kapcsolódó digitális megőrzési rendszerben tárolt fájlok eredeti és megőrzési példányait.</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/arDominionB5Plugin/modules/settings/templates/permissionsSuccess.php</note>
       </trans-unit>
       <trans-unit id="b04b422663b801286bc8fe14337c8e46b9ca2d76">
         <source xml:space="preserve">When enabled, the copyright pop-up will be applied to every %1%, regardless of whether there is an accompanying Rights statement.</source>
+        <target state="translated">Amikor engedélyezve van, a szerzői jogi felugró ablak minden %1% számára érvényesül, függetlenül attól, hogy van-e hozzá tartozó szerzői jogi nyilatkozat.</target>
         <note>https://github.com/artefactual/atom/blob/master/apps/qubit/modules/settings/templates/permissionsSuccess.php</note>
       </trans-unit>
       <trans-unit id="c467df40f109045995260e6463dab060c267a109">
         <source xml:space="preserve">You will also be able to review and individually modify each description title on the next page after clicking "Upload."</source>
+        <target state="translated">Lehetőség van felülvizsgálni és egyenként módosítani minden leírás címét a következő oldalon, a „Feltöltés” hivatkozásra kattintva.</target>
         <note>https://github.com/artefactual/atom/blob/master/apps/qubit/modules/informationobject/templates/multiFileUploadSuccess.php</note>
       </trans-unit>
       <trans-unit id="433e80c4d2ce50196735d6e3fde038ad98ab3bcf" xml:space="preserve">
@@ -10635,6 +10654,7 @@ Publikációt meghatározó kifejezéseket illetően:
       </trans-unit>
       <trans-unit id="8cbecd540cfe5ae7ac2c6255c83a8a906fe7cd21">
         <source xml:space="preserve">%du% &lt;abbr title="1 GB = 1 000 000 000 bytes"&gt;GB&lt;/abbr&gt; of &lt;em&gt;Unlimited&lt;/em&gt;</source>
+        <target state="translated">%du% &lt;abbr title="1 GB = 1 000 000 000 bytes"&gt;GB&lt;/abbr&gt; a &lt;em&gt;Korlátlanból&lt;/em&gt;</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/arDominionB5Plugin/modules/repository/templates/_uploadLimit.php</note>
       </trans-unit>
       <trans-unit id="31cb8ebdd8929e1a64627c0799b74b8fdf1d195d" xml:space="preserve">
@@ -10648,50 +10668,62 @@ Publikációt meghatározó kifejezéseket illetően:
       </trans-unit>
       <trans-unit id="125d8aa6b348d7c1906ce440798c3f13646b16cf">
         <source xml:space="preserve">%1%Identifier%2% - This field is marked as mandatory in the relevant descriptive standard.</source>
+        <target state="translated">%1%Azonosító%2% - Ez a mező kötelezőként szerepel a releváns leírási szabványban.</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/sfDcPlugin/modules/sfDcPlugin/actions/indexAction.class.php</note>
       </trans-unit>
       <trans-unit id="383d898d01df0f4d4b470026ea0a55423de31eb8">
         <source xml:space="preserve">%1%Title%2% - This field is marked as mandatory in the relevant descriptive standard.</source>
+        <target state="translated">%1%Cím%2% - Ez a mező kötelezőként szerepel a releváns leírási szabványban.</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/sfDcPlugin/modules/sfDcPlugin/actions/indexAction.class.php</note>
       </trans-unit>
       <trans-unit id="f46c96967052c110064d18c2b28afc8570d77eeb">
         <source xml:space="preserve">Acquisition date - This field is marked as mandatory in the relevant descriptive standard.</source>
+        <target state="translated">Gyarapítási dátum - Ez a mező kötelezőként szerepel a releváns leírási szabványban.</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/qtAccessionPlugin/modules/accession/actions/indexAction.class.php</note>
       </trans-unit>
       <trans-unit id="2103e6e0f4978ec7b42a5e93d000c6c2fa14655d">
         <source xml:space="preserve">Authorized form of name - This field is marked as mandatory in the relevant descriptive standard.</source>
+        <target state="translated">Szabványosított névforma - Ez a mező kötelezőként szerepel a releváns leírási szabványban.</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/qtAccessionPlugin/modules/donor/actions/indexAction.class.php</note>
       </trans-unit>
       <trans-unit id="9b364e177b078c84e3da63de9bfdc3217cdffe75">
         <source xml:space="preserve">Date of acquisition - This field is marked as mandatory in the relevant descriptive standard.</source>
+        <target state="translated">Gyarapodás dátuma - Ez a mező kötelezőként szerepel a releváns leírási szabványban.</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/qtAccessionPlugin/modules/deaccession/actions/indexAction.class.php</note>
       </trans-unit>
       <trans-unit id="c68f1605d5148df6214e6c795701b2efc7f17799">
         <source xml:space="preserve">Date(s) - This field is marked as mandatory in the relevant descriptive standard.</source>
+        <target state="translated">Dátum(ok) - Ez a mező kötelezőként szerepel a releváns leírási szabványban.</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/arDacsPlugin/modules/arDacsPlugin/actions/indexAction.class.php</note>
       </trans-unit>
       <trans-unit id="c6701e5b3307ca8140b7b982ae4721541a461a5e">
         <source xml:space="preserve">Description - This field is marked as mandatory in the relevant descriptive standard.</source>
+        <target state="translated">Leírás - Ez a mező kötelezőként szerepel a releváns leírási szabványban.</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/qtAccessionPlugin/modules/deaccession/actions/indexAction.class.php</note>
       </trans-unit>
       <trans-unit id="42315c340e6c6162b423612ebb6bb66ef88bff18">
         <source xml:space="preserve">Extent - This field is marked as mandatory in the relevant descriptive standard.</source>
+        <target state="translated">Terjedelem - Ez a mező kötelezőként szerepel a releváns leírási szabványban.</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/arDacsPlugin/modules/arDacsPlugin/actions/indexAction.class.php</note>
       </trans-unit>
       <trans-unit id="38f3fbd305c6e7200083e8c0e9ac7afbea4bfb09">
         <source xml:space="preserve">Identifier - This field is marked as mandatory in the relevant descriptive standard.</source>
+        <target state="translated">Azonosító - Ez a mező kötelezőként szerepel a releváns leírási szabványban.</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/arDacsPlugin/modules/arDacsPlugin/actions/indexAction.class.php</note>
       </trans-unit>
       <trans-unit id="d55f5739060aa85c91eac38ab695787814b832d7">
         <source xml:space="preserve">Level of description - This field is marked as mandatory in the relevant descriptive standard.</source>
+        <target state="translated">Leírási szint - Ez a mező kötelezőként szerepel a releváns leírási szabványban.</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/sfRadPlugin/modules/sfRadPlugin/actions/indexAction.class.php</note>
       </trans-unit>
       <trans-unit id="f58417afa3d329bac5551b7228eeeb93af97e30f">
         <source xml:space="preserve">Location information - This field is marked as mandatory in the relevant descriptive standard.</source>
+        <target state="translated">Raktári elhelyezési információ - Ez a mező kötelezőként szerepel a releváns leírási szabványban.</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/qtAccessionPlugin/modules/accession/actions/indexAction.class.php</note>
       </trans-unit>
       <trans-unit id="d61cfa63b4185ef490f5b390c9cc9b4541e3c18c">
         <source xml:space="preserve">Name and location of repository - This field is marked as mandatory in the relevant descriptive standard.</source>
+        <target state="translated">A repozitórium neve és helye - Ez a mező kötelezőként szerepel a releváns leírási szabványban.</target>
         <note>https://github.com/artefactual/atom/blob/master/plugins/arDacsPlugin/modules/arDacsPlugin/actions/indexAction.class.php</note>
       </trans-unit>
       <trans-unit id="826328af3e26da316a83790aa7d3208b79a8e01d">
